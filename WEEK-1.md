@@ -2,7 +2,20 @@
 
 ## Benchmark creation
 
-Voor mijn onderzoek naar verschillende dating platforms heb ik de methode "Benchmark creation" toegepast. Bij het toepassen van de methode kijk je als designer naar bestaande producten met als doel kennis op te doen om vervolgens te gebruiken in een eigen product. Tijdens mijn benchmark creation ben ik gaan kijken naar de volgende 6 dating platforms: **_e-Matching_**, **_tinder_**, **_the Inner Circle_**, **_Parship_**, **_happn_** en **_lexa_**.  
+Voor mijn onderzoek naar verschillende dating platforms heb ik de methode "Benchmark creation" toegepast. Bij het toepassen van de methode kijk je als designer naar bestaande producten met als doel kennis op te doen om vervolgens te gebruiken in een eigen product. Tijdens mijn benchmark creation ben ik gaan kijken naar de volgende 6 dating platforms: **_e-Matching_**, **_tinder_**, **_the Inner Circle_**, **_Parship_**, **_happn_** en **_lexa_**.
+
+### e-Matching
+
+### tinder
+
+### the Inner Circle
+
+### Parship
+
+### happn
+
+### lexa
+
 
 ## Style Guide
 
