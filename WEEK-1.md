@@ -2,7 +2,7 @@
 
 ## Benchmark
 
-Voor mijn onderzoek naar verschillende dating platforms de methode 
+Voor mijn onderzoek naar verschillende dating platforms heb ik de methode "Benchmark creation" toegepast.
 
 ## Style Guide
 
