@@ -12,10 +12,19 @@ Voor mijn onderzoek naar verschillende dating platforms heb ik de methode "Bench
 
 
 ### User intentions
-* zoeken naar een date
+* Zoeken naar een potentiële relatie
+* Zoeken naar nieuwe vrienden
+* Zoeken naar een 
 
 
-### User 
+### User search
+
+### User actions
+* Filteren op geslacht (man, vrouw, beiden)
+
+### Playful user interactions
+
+
 
 
 ## Style Guide
