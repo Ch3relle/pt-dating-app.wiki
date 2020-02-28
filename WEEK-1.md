@@ -20,7 +20,7 @@ Voor mijn onderzoek naar verschillende dating platforms heb ik de methode "Bench
 
 ## Style Guide
 
-Een ander deel van mijn onderzoek is het samenstellen van een style guide. Met een style guide geef je in een oogopslag de stijl van een bedrijf of product weer, in dit geval, 3 dating platforms. Ik heb een stijl guide van de website van de volgende drie dating platforms: **_happn_**(afb.1), **_tinder_**(afb.2) en **_lexa_**(afb.3).
+Een ander deel van mijn onderzoek is het samenstellen van een style guide. Met een style guide geef je in een oogopslag de stijl van een bedrijf of product weer. Ik heb een stijl guide van de dating app wat ik tijdens Project TECH ga maken.
 
 
 ![]()
