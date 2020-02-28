@@ -24,12 +24,6 @@ Een ander deel van mijn onderzoek is het samenstellen van een style guide. Met e
 
 
 ![]()
-_Afb. 1_ **Style Guide van happn**
-
-![]()
-_Afb. 2_ **Style Guide van tinder**
-
-![]()
-_Afb. 3_ **Style Guide van lexa**
+_Afb. 1_ **Style Guide voor Project TECH**
 
 
